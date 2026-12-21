@@ -7,7 +7,7 @@ pipeline {
 
     environment {
         SONAR_HOST_URL = 'http://16.50.111.240:9000'
-        SONAR_TOKEN    = credentials('sonarqube-token')
+        SONAR_TOKEN    = credentials('Declarative_pipeline')
     }
 
     stages {
